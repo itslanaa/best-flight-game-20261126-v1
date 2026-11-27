@@ -287,7 +287,7 @@ function drawTitle(ctx, state) {
   centred(ctx, '8 GOLD RINGS  •  ONE VOLCANIC ISLAND  •  RUNWAY 09 ON THE SOUTH COAST', 640, 186, 16, GREEN);
   panel(ctx, 400, 232, 480, 118);
   centred(ctx, 'FLY THE RINGS, THEN LAND', 640, 246, 17, '#fff3df');
-  label(ctx, 'ARROWS / WASD .... PITCH + BANK', 428, 278, 14);
+  label(ctx, 'ARROWS ........... PITCH + BANK', 428, 278, 14);
   label(ctx, 'W / S ............ THROTTLE', 428, 300, 14);
   label(ctx, 'V ................ CHASE / COCKPIT VIEW', 428, 322, 14);
   centred(ctx, 'PRESS ENTER TO FLY', 640, 372, 26, AMBER);

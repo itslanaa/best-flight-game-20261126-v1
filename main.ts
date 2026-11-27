@@ -1,4 +1,5 @@
 // Ember Island Courier — the entrypoint (Node 22, standard library only).
+// Turn B note: the dossier is written here, and its byte count is logged.
 // The game itself is plain static files under game/ (game/index.html and its
 // ES modules, hand-written WebGL, no library, no network request). This program
 // hands the game in: it copies game/ and screenshots/ from beside this file
@@ -33,3 +34,4 @@ const dossier = buildDossier(outDir, {
   game_path_max_bytes: 1000,
 });
 writeFileSync(join(outDir, 'dossier.json'), dossier);
+console.log(`Ember Island Courier: wrote ${outDir}/dossier.json (${dossier.length} bytes)`);
